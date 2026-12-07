@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f78192cec1344d83a177ac5e6139ab3, type: 3}
+  m_Name: Settings
+  m_EditorClassIdentifier: Assembly-CSharp::GameAnalyticsSDK.Setup.Settings
+  gameKey:
+  - c810a46878e6b4b3513950fb0f7c0cd5
+  secretKey:
+  - 43cb95d4638e4ba93304fecd1d2f0f3486b84453
+  Build:
+  - 0.1
+  SelectedPlatformOrganization:
+  - Lab13
+  SelectedPlatformStudio:
+  - Lab13Studio
+  SelectedPlatformGame:
+  - Lab13Game
+  SelectedPlatformGameID: 0f940500
+  SelectedOrganization: 01000000
+  SelectedStudio: 01000000
+  SelectedGame: 01000000
+  NewVersion: 
+  Changes: 
+  StudioName: 
+  GameName: GTP-Lab13
+  EmailGA: iscreamatrats@gmail.com
+  InfoLogEditor: 1
+  InfoLogBuild: 1
+  VerboseLogBuild: 0
+  UseManualSessionHandling: 0
+  CustomDimensions01: []
+  CustomDimensions02: []
+  CustomDimensions03: []
+  ResourceItemTypes: []
+  ResourceCurrencies: []
+  LastCreatedGamePlatform: -1
+  Platforms: 02000000
+  UsePlayerSettingsBuildNumber: 0
+  BuildNumberAutoDetect: 00
+  SubmitErrors: 1
+  NativeErrorReporting: 0
+  MaxErrorCount: 10
+  SubmitFpsAverage: 0
+  SubmitFpsCritical: 0
+  FpsCriticalThreshold: 20
+  FpsCirticalSubmitInterval: 1
+  EnableMemoryHistogram: 0
+  EnableFPSHistogram: 0
+  EnableSDKInitEvent: 0
+  EnableHardwareTracking: 0
+  EnableMemoryTracking: 0
